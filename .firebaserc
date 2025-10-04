@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "filipe-resume-20251003"
+  },
+  "targets": {
+    "filipe-resume-20251003": {
+      "hosting": {
+        "resumeSite": [
+          "filiperesume"
+        ]
+      }
+    }
+  }
+}

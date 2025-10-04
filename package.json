@@ -1,0 +1,22 @@
+{
+  "name": "filipe-resume-generator",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "firebase:login": "npx firebase login",
+    "firebase:use": "npx firebase use",
+    "serve": "npx firebase emulators:start --only hosting",
+    "deploy": "npx firebase deploy --only hosting"
+  },
+  "keywords": ["resume", "cv", "pdf", "generator"],
+  "author": "Filipe Godoi",
+  "license": "ISC",
+  "description": "Modern resume generator with PDF export functionality",
+  "dependencies": {
+    "express": "^5.1.0",
+    "puppeteer": "^24.23.0"
+  }
+}

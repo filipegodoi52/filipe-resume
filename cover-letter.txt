@@ -1,0 +1,38 @@
+Subject: Application for AI Automation Engineer Position - Filipe Godoi
+
+Dear Blue Orange Digital Hiring Team,
+
+I am writing to express my strong interest in the AI Automation Engineer position at Blue Orange Digital. With my extensive experience in AI implementation, automation development, and product management, combined with my proven track record of translating business requirements into scalable technical solutions, I am excited about the opportunity to contribute to your boutique data & AI consultancy.
+
+Your company's mission to help organizations "turn data into growth" through AI-powered automations perfectly aligns with my professional passion and expertise. Having developed practical GenAI solutions, chatbots, and automation systems for real companies across educational and service sectors, I understand the transformative power of well-designed automation workflows.
+
+**Why I'm the Right Fit:**
+
+**Automation & AI Experience:** I have hands-on experience building complete AI-powered systems, including intelligent chatbots integrated with business management systems for Pets Pedreira and a comprehensive educational platform for Wordtris. My work with N8N for process automation directly matches your technology stack requirements.
+
+**Technical Proficiency:** My expertise spans Node.js, Python, and API integrations (Google Sheets API, Firebase, GenAI APIs including ChatGPT, Gemini, and Claude). I've successfully integrated third-party platforms and built scalable solutions that improve operational efficiency.
+
+**Business-Technical Translation:** My background as both a technical implementer and business leader (CEO of Wordtris Idiomas, Product Manager at LibertyPay/NCR) gives me the consultative mindset you're seeking. I excel at gathering requirements from stakeholders, understanding business pain points, and translating them into effective technical solutions.
+
+**AI/LLM Expertise:** I have real-world experience with prompt design, AI model integration, and cost management across multiple LLM platforms. My projects demonstrate practical application of AI for business automation, teaching support, and process optimization.
+
+**Client-Facing Experience:** Having taught English since 2008 and managed client relationships in various roles, I'm comfortable presenting to stakeholders and transferring knowledge effectively. My multilingual abilities (English, Spanish, Italian) and cultural awareness from working with international clients at Teleperformance add additional value.
+
+**What I Bring to Blue Orange Digital:**
+
+- Proven ability to design and build automations that deliver "more with less"
+- Experience with version control (GitHub) and modern development practices
+- Strong documentation skills and template-building mindset
+- Track record of implementing AI solutions that drive measurable business results
+- Collaborative approach with cross-functional teams
+
+I'm particularly excited about the opportunity to work at the intersection of AI and workflow engineering, contributing to your automation suite while helping Fortune 500 clients and startups achieve their growth objectives. The people-first culture and emphasis on continuous learning align perfectly with my values and career aspirations.
+
+I would welcome the opportunity to discuss how my experience in AI automation, business process optimization, and client consultation can contribute to Blue Orange Digital's continued success. Thank you for considering my application.
+
+Best regards,
+Filipe Godoi
+
+Email: filipegodoi52@gmail.com
+Phone: (19) 99976-9750
+Location: Pedreira, SP (Remote-friendly)
